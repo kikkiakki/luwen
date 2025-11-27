@@ -1,3 +1,16 @@
+rust-luwen (1.0.0) noble; urgency=medium
+
+  [ Zakhary Kaplan ]
+  * fix: repair response data in `bh_arc_msg`
+
+  [ Petra Alexson ]
+  * Add version_bump_type input param to release workflow
+
+  [ Tenstorrent Releases ]
+  * Cargo Release independent packages
+
+ -- Tenstorrent Releases <releases@tenstorrent.com>  Thu, 27 Nov 2025 21:33:02 +0000
+
 rust-luwen (0.7.18) noble; urgency=medium
 
   [ Zakhary Kaplan ]

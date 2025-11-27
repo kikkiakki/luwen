@@ -1,6 +1,6 @@
 [package]
 name = "luwen-api"
-version = "0.7.15"
+version = "1.0.0"
 description = """
 High-level interface for Tenstorrent device interactions
 """
